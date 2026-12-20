@@ -1,24 +1,107 @@
-# 💫 About Me:
-Newly graduated Software Engineer (B.Eng.) from Metropolia, specializing in Game Programming, Backend Systems, and Full-Stack Development. <br><br>My core strength lies in combining strict programming logic and performance optimization from the gaming world with modern, scalable web architectures and data-driven solutions. I have a passion for transforming complex customer and system requirements into clean, performant, and reliable code.<br><br>🚀 What I Do:<br>• Backend & APIs: Node.js, Python (FastAPI), and SQL.<br>• Full-Stack Web: React, Node.js, TypeScript (Full Stack Open by University of Helsinki).<br>• Interactive Experiences: Unity (C#) and C++.<br>
+<div align="center">
+<!-- <!---->-->
+<!---->
+<h1 align="center">Hey, I'm Benjamin 👋</h1>
+<h6>Full-Stack & Backend Developer</h6>
+</div> 
 
+<p align="center">
+<a href="https://linkedin.com" target="_blank">
+  <img src="https://shields.io"/>
+</a>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Benjamin Masena ) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@benjaminmasena183) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:benjamin.masena@gmail.com) 
+  <a href="https://itch.io" target="_blank">
+    <img src="https://shields.io"/>
+  </a>
 
-# 💻 Tech Stack:
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ap5einei&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=ap5einei&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ap5einei&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+  <a href="mailto:benjamin.masena@gmail.com" target="_blank">
+    <img src="https://shields.io"/>
+  </a>
+</p>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ap5einei&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+## 🧑‍💻 About Me
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<em>Software Engineer (B.Eng.) graduated from Metropolia University of Applied Sciences, specializing in Full-Stack Web Development, Backend Systems, and Game Programming.</em>
 
----
-[![](https://komarev.com/ghpvc/?username=ap5einei&icon=0&color=0)](https://visitcount.itsvg.in)
+- 🏙️ Based in **Helsinki, Finland** — building reliable SaaS applications, real-time data flows, and API integrations for production.
+- 🔭 Combining strict programming logic and performance optimization with modern web architectures and **secure coding principles**.
+- 💡 Experienced with **C# (.NET), TypeScript, React, Node.js, Python (FastAPI)**, relational databases (SQL), and privacy-first local AI tools.
+- 🌐 Passionate about **DevOps/CI/CD automation** (GitHub Actions, Docker) and information security standards (**ISO/IEC 27001**).
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 🛠️ Tech Stack
+
+### Backend & Languages
+![C#](https://shields.io)
+![.NET](https://shields.io)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Python](https://shields.io)
+![FastAPI](https://shields.io)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://shields.io)
+![REST API](https://img.shields.io/badge/REST%20API-005571?style=flat-square&logo=fastapi&logoColor=white)
+
+### Frontend
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Tailwind CSS](https://shields.io)
+
+### Database & AI
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Microsoft SQL Server](https://shields.io)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Prisma](https://shields.io)
+
+### DevOps & Tooling
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Git](https://shields.io)
+![Linux](https://shields.io)
+![Unity](https://shields.io)
+
+### Code Quality & Security
+![OWASP](https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=flat-square&logo=selenium&logoColor=white)
+![GDPR](https://shields.io)
+
+## 🚀 Featured Project — RAG-API-with-FastAPI
+
+> Privacy-first Retrieval-Augmented Generation API enabling document-based querying with local LLMs without exposing sensitive data to external cloud providers.
+
+| Layer | Stack |
+|---|---|
+| **Backend & API** | Python · FastAPI · REST API |
+| **AI & Vector DB** | ChromaDB · Local LLMs |
+| **Security & Privacy** | Local Data Processing · Zero External Cloud Exposure |
+| **DevOps** | Docker · Git · GitHub Actions |
+
+<p>
+  <a href="https://github.com">
+    <img src="https://shields.io"/>
+  </a>
+<br></br>
+  <a href="https://github.com">
+    <img src="https://shields.io"/>
+  </a>
+</p>
+
+## 📊 GitHub Stats
+
+<div align="center">
+ 
+<img src="https://streak-stats.demolab.com/?user=ap5einei&theme=dark&hide_border=true" height="160"/>
+  
+![](https://github-readme-stats.shion.dev/api?username=ap5einei&theme=dark&hide_border=true&include_all_commits=false&count_private=true)
+
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=ap5einei&theme=dark&hide_border=true&include_all_commits=false&count_private=true&layout=compact)
+
+<img src="https://img.shields.io/github/followers/ap5einei?label=Followers&style=for-the-badge&logo=github&color=1a1b27&labelColor=0D1117"/>
+
+<img src="https://img.shields.io/github/stars/ap5einei?affiliations=OWNER&label=Total%20Stars&style=for-the-badge&logo=github&color=1a1b27&labelColor=0D1117"/>
+
+<img src="https://shields.io"/>
+</div>
+
+<p align="center"><sub>Benjamin · <a href="https://www.gitskins.com/readme-generator?template=community-cat-fullstack-read-me-4a6c">Cat Fullstack Read.me</a> template by <a href="https://www.gitskins.com/creators/Lele97">@Lele97</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ap5einei">GitSkins</a></sub></p>
