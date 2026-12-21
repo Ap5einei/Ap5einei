@@ -1,6 +1,8 @@
 # 💫 About Me:
 Software Engineer (B.Eng.) from Metropolia University of Applied Sciences, specializing in Full-Stack Web Development, Backend Systems, and Game Programming. I combine strict logic and performance optimization with scalable SaaS architectures, secure APIs, and local AI solutions. What I Do: Full-Stack Web (React, Next.js, TypeScript, Tailwind CSS), Backend & APIs (Node.js, C# .NET, Python FastAPI, SQL), Security & DevOps (OWASP, GDPR, Docker, GitHub Actions), and Game Dev (Unity C#, C++).
 
+[![My GitHub Wrapped](https://www.gitskins.com/api/card/wrapped?username=Ap5einei&look=sunset)](https://www.gitskins.com/Ap5einei/wrapped?look=sunset)
+
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/benjaminmasena) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Benjamin.masena@gmail.com) 
