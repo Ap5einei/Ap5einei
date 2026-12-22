@@ -9,18 +9,20 @@
 </div>
 
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ap5einei"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://gitskins.com" />
-  <img src="https://gitskins.com" width="100%" alt="A map of Benjamin's projects" />
+ <source media="(prefers-color-scheme: light)" srcset="https://gitskins.com" />
+ <img src="https://gitskins.com" width="100%" alt="A map of Benjamin's projects" />
 </picture></a>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://gitskins.com" />
-  <img src="https://gitskins.com" width="100%" alt="Languages on the map" />
+ <source media="(prefers-color-scheme: light)" srcset="https://gitskins.com" />
+ <img src="https://gitskins.com" width="100%" alt="Languages on the map" />
 </picture>
 
+<a href="https://github.com/ap5einei">GitHub</a>
+
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://gitskins.com" />
-  <img src="https://gitskins.com" width="100%" alt="About Benjamin: Full-Stack & Backend Developer" />
+ <source media="(prefers-color-scheme: light)" srcset="https://gitskins.com" />
+ <img src="https://gitskins.com" width="100%" alt="About Benjamin: Open-source maintainer" />
 </picture>
 
 [![My GitHub Wrapped](https://www.gitskins.com/api/card/wrapped?username=Ap5einei&look=sunset)](https://www.gitskins.com/Ap5einei/wrapped?look=sunset)
@@ -36,8 +38,8 @@
 * **Security & DevOps:** `OWASP` · `GDPR Compliance` · `Docker` · `GitHub Actions (CI/CD)` · `ISO/IEC 27001`
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://gitskins.com" />
-  <img src="https://gitskins.com" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+ <source media="(prefers-color-scheme: light)" srcset="https://gitskins.com" />
+ <img src="https://gitskins.com" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
 <sub>Project Map · drawn from my public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ap5einei">GitSkins</a></sub>
